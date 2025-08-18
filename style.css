@@ -52,7 +52,6 @@ section .hero-Text1{
 .hero-Text1 .video{
     height: 100px;
     width: 400px;
-    padding-top: 100px;
     background-color: black;
     border-radius: 100px;
     margin-top: 40px;
@@ -60,13 +59,21 @@ section .hero-Text1{
     background-size: cover;
     background-position: right;
     padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
 }
 .video .play{
-    height: 100%;
-    width: 50px;
-    border-radius: 100px;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    
     background-color: azure;
     border: 2px solid rgb(42, 144, 165);
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='35,25 75,50 35,75' fill='%232a90a5'/></svg>");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 80%;
 }
 
 section .hero-Text2{
