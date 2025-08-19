@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: #d5ff40;
+}
+nav{
+    padding: 50px 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+nav .part2{
+    display: flex;
+    align-items: center;
+}
+nav h2{
+    font-size:48px ;
+    font-weight:300 ;
+}
+nav a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+    font-weight: 400;
+}
+section{
+    /*background-color: rgb(215, 246, 250);*/
+    padding: 50px 100px;
+}
+section .hero-Text1{
+    /*background-color: aqua;*/
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+.hero-Text1 h1{
+    font-size: 180px;
+    font-weight: 900;
+    line-height: 200px;
+}
+.hero-Text1 .video{
+    height: 100px;
+    width: 400px;
+    padding-top: 100px;
+    background-color: black;
+    border-radius: 100px;
+    margin-top: 40px;
+    background-image: url(https://images.unsplash.com/photo-1749248120469-c41bf8471a48?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDE0MXxDRHd1d1hKQWJFd3x8ZW58MHx8fHx8);
+    background-size: cover;
+    background-position: right;
+    padding: 10px;
+}
+.video .play{
+    height: 100%;
+    width: 50px;
+    border-radius: 100px;
+    background-color: azure;
+    border: 2px solid rgb(42, 144, 165);
+}
+
+section .hero-Text2{
+    /*background-color: aqua;*/
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+.hero-Text2 h1{
+    font-size: 180px;
+    font-weight: 900;
+    line-height: 200px;
+}
+.hero-Text2 p{
+    font-size: 30px;
+    width: 900px;
+    font-weight: 400;
+    /*line-height: 200px;*/
+    margin-left: 180px;
+    margin-bottom: 30px;
+}
